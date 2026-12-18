@@ -12,8 +12,11 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+def result(a,b):
+    return a%b
 
 ## Output
+<img width="1052" height="215" alt="image" src="https://github.com/user-attachments/assets/ed1b2463-b8b1-4e63-8886-ccd25f123147" />
 
 ## Result
+Successfully wrote a Python program that defines a function which accepts two values and returns their modulo using the % operator.
